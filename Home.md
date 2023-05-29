@@ -6,7 +6,7 @@
  </p>
 </a>
 
-                                               NXP PN7150 NFC device
+                                                  NXP PN7150 NFC device
 
 When including Near Field Communication (NFC) into your application, you will typically do it through a dedicated integrated circuit such as the RC522 or PN532. The latest and most advanced NFC component is the NXP PN7150
 
