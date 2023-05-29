@@ -1,5 +1,13 @@
 # Welcome to the ElectronicCats-PN7150 wiki!
 
+<a href="https://github.com/ElectronicCats/mpu6050/wiki">
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/ElectronicCats-PN7150/assets/122187221/acab47c9-d39c-4a7d-ba49-49f04504b8f2" height="400" />
+ </p>
+</a>
+
+                                                                       NXP PN7150 NFC device
+
 When including Near Field Communication (NFC) into your application, you will typically do it through a dedicated integrated circuit such as the RC522 or PN532. The latest and most advanced NFC component is the NXP PN7150
 
 Most of NFC is being standardized by the NFC Forum. Even if it is a non-profit organisation, the NFC-Forum standards are only free for members, and membership is expensive. So this Wiki is written to help you getting started with NFC.
