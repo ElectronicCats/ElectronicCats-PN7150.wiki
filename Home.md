@@ -1,4 +1,4 @@
-# Welcome to the ElectronicCats-PN7150 wiki!
+# Welcome to the PN7150 wiki!
 
 <a href="https://github.com/ElectronicCats/mpu6050/wiki">
  <p align="center">
