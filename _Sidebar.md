@@ -26,4 +26,4 @@
 * [**FAQs**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs)
   * [If my board does not have a PN7150 module embedded, can I use an external module having a PN7150 embedded?](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs#if-my-board-does-not-have-a-pn7150-module-embedded-can-i-use-an-external-module-having-a-pn7150-embedded)
   * [Is it possible to use the NDEF Tag Emulation?](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs#is-it-possible-to-use-the-ndef-tag-emulation)
-  *[Contact Us](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs#my-question-is-not-here-%EF%B8%8F-or-i-would-like-to-contribute-to-this-library)
+  * [Contact Us](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs#my-question-is-not-here-%EF%B8%8F-or-i-would-like-to-contribute-to-this-library)
