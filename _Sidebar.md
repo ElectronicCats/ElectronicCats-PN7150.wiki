@@ -21,7 +21,7 @@
 * [**Examples**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples)
   * [Detecting an NFC Card/Tag](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#detecting-an-nfc-cardtag)
   * [Detecting an NFC Reader](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#detecting-an-nfc-reader)
-  * [Other examples](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#examples-folder)
+  * [Examples Folder](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#examples-folder)
 
 * [**FAQs**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs)
   * [If my board does not have a PN7150 module embedded, can I use an external module having a PN7150 embedded?](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs#if-my-board-does-not-have-a-pn7150-module-embedded-can-i-use-an-external-module-having-a-pn7150-embedded)
