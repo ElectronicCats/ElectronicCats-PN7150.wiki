@@ -12,6 +12,8 @@
 
 * [**Understanding PN7150 Library**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library)
   * [Compatible architectures and boards](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library#compatible-architectures-and-boards)
+  * [Compatible tags](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library#compatible-tags)
+
 
 * [**First steps**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/5.-First-Steps)
   * [Installing PN7150 Library](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/5.-First-Steps#installing-pn7150-library)
