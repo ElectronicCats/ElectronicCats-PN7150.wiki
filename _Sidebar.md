@@ -7,8 +7,8 @@
 * [**How NFC technology works**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/2.-How-NFC-technology-works%3F)
 
 * [**PN7150 and PN7160 Modules**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/3.-PN7150-and-PN7160-Modules)
-  * [NCI](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/3.-PN7150-Module#nci)
-  * [PN7150 Interface](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/3.-PN7150-Module#pn7150-interface)
+  * [NCI](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/3.-PN7150-and-PN7160-Modules#nci)
+  * [I2C Interface](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/3.-PN7150-and-PN7160-Modules#i2c-interface)
 
 * [**Understanding PN7150 Library**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library)
   * [Compatible architectures and boards](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library#compatible-architectures-and-boards)
