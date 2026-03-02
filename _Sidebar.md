@@ -14,6 +14,7 @@
   * [Compatible architectures and boards](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library#compatible-architectures-and-boards)
   * [Compatible tags](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library#compatible-tags)
   * [Communication method](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library#communication-method)
+  * [About IRQ and VEN pins](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/4.-Understanding-PN7150-Library#about-irq-and-ven-pins)
 
 
 * [**First steps**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/5.-First-Steps)
