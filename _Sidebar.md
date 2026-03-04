@@ -25,7 +25,7 @@
 * [**Examples**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples)
   * [Detecting an NFC Card/Tag](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#detecting-an-nfc-cardtag)
   * [Detecting an NFC Reader](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#detecting-an-nfc-reader)
-  * [Examples Folder](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#examples-status)
+  * [Examples Status](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#examples-status)
   * [Examples Folder](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/6.-Examples#examples-folder)
 
 * [**FAQs**](https://github.com/ElectronicCats/ElectronicCats-PN7150/wiki/7.-FAQs)
